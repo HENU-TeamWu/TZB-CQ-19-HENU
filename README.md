@@ -1,4 +1,4 @@
-<img src="/img/HENU.png" width="1000" >
+<img src="/HENU.png" width="1000" >
 
 # 电力调度优化算法库
 
@@ -160,7 +160,7 @@ python DQAOA.py
 
 
 ## 核心成员
-<img src="/img/Contributors.png" width="600" alt="核心成员，欢迎关注">
+<img src="/Contributors.png" width="600" alt="核心成员，欢迎关注">
 
 
 ***
